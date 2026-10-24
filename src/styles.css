@@ -1,0 +1,183 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * SpeakSync design system — NieR:Automata-inspired industrial research console.
+ * Light, clean ground with soft slate text, thin rules and pastel chart colours.
+ */
+
+@theme inline {
+  --radius-sm: 0.5rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.5rem;
+  --radius-3xl: 0.5rem;
+  --radius-4xl: 0.5rem;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-olive: var(--olive);
+  --color-bronze: var(--bronze);
+  --color-ink-soft: var(--ink-soft);
+  --color-panel: var(--panel);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --font-display: "Space Grotesk", "IBM Plex Sans", sans-serif;
+  --font-sans: "IBM Plex Sans", "Inter", sans-serif;
+}
+
+:root {
+  --radius: 0.5rem;
+  --background: oklch(0.975 0.006 95);
+  --foreground: oklch(0.36 0.02 255);
+  --card: oklch(0.995 0.003 95);
+  --card-foreground: oklch(0.36 0.02 255);
+  --panel: oklch(0.995 0.003 95);
+  --popover: oklch(0.995 0.003 95);
+  --popover-foreground: oklch(0.36 0.02 255);
+  --primary: oklch(0.58 0.1 240);
+  --primary-foreground: oklch(0.99 0.003 95);
+  --secondary: oklch(0.95 0.008 95);
+  --secondary-foreground: oklch(0.36 0.02 255);
+  --muted: oklch(0.955 0.007 95);
+  --muted-foreground: oklch(0.55 0.02 255);
+  --accent: oklch(0.94 0.012 95);
+  --accent-foreground: oklch(0.36 0.02 255);
+  --destructive: oklch(0.58 0.15 30);
+  --destructive-foreground: oklch(0.99 0.003 95);
+  --border: oklch(0.9 0.008 95);
+  --input: oklch(0.9 0.008 95);
+  --ring: oklch(0.7 0.06 240);
+  --ink-soft: oklch(0.5 0.02 255);
+  --olive: oklch(0.68 0.1 160);
+  --bronze: oklch(0.72 0.12 55);
+  --chart-1: oklch(0.65 0.09 240);
+  --chart-2: oklch(0.68 0.1 160);
+  --chart-3: oklch(0.72 0.12 55);
+  --chart-4: oklch(0.75 0.03 95);
+  --chart-5: oklch(0.85 0.02 95);
+  --sidebar: oklch(0.995 0.003 95);
+  --sidebar-foreground: oklch(0.36 0.02 255);
+  --sidebar-primary: oklch(0.58 0.1 240);
+  --sidebar-primary-foreground: oklch(0.99 0.003 95);
+  --sidebar-accent: oklch(0.94 0.012 95);
+  --sidebar-accent-foreground: oklch(0.36 0.02 255);
+  --sidebar-border: oklch(0.9 0.008 95);
+  --sidebar-ring: oklch(0.7 0.06 240);
+}
+
+.dark {
+  --background: oklch(0.24 0.008 80);
+  --foreground: oklch(0.9 0.02 90);
+  --card: oklch(0.28 0.009 80);
+  --card-foreground: oklch(0.9 0.02 90);
+  --panel: oklch(0.27 0.009 80);
+  --popover: oklch(0.28 0.009 80);
+  --popover-foreground: oklch(0.9 0.02 90);
+  --primary: oklch(0.9 0.02 90);
+  --primary-foreground: oklch(0.24 0.008 80);
+  --secondary: oklch(0.33 0.01 80);
+  --secondary-foreground: oklch(0.9 0.02 90);
+  --muted: oklch(0.33 0.01 80);
+  --muted-foreground: oklch(0.68 0.015 84);
+  --accent: oklch(0.36 0.012 82);
+  --accent-foreground: oklch(0.9 0.02 90);
+  --destructive: oklch(0.6 0.15 33);
+  --destructive-foreground: oklch(0.95 0.01 90);
+  --border: oklch(0.42 0.012 82);
+  --input: oklch(0.42 0.012 82);
+  --ring: oklch(0.7 0.015 84);
+  --ink-soft: oklch(0.75 0.015 84);
+  --olive: oklch(0.68 0.06 105);
+  --bronze: oklch(0.68 0.08 62);
+  --chart-1: oklch(0.88 0.015 88);
+  --chart-2: oklch(0.68 0.06 105);
+  --chart-3: oklch(0.68 0.08 62);
+  --chart-4: oklch(0.58 0.02 82);
+  --chart-5: oklch(0.46 0.015 82);
+  --sidebar: oklch(0.27 0.009 80);
+  --sidebar-foreground: oklch(0.9 0.02 90);
+  --sidebar-primary: oklch(0.9 0.02 90);
+  --sidebar-primary-foreground: oklch(0.24 0.008 80);
+  --sidebar-accent: oklch(0.36 0.012 82);
+  --sidebar-accent-foreground: oklch(0.9 0.02 90);
+  --sidebar-border: oklch(0.42 0.012 82);
+  --sidebar-ring: oklch(0.7 0.015 84);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
+
+@utility label-xs {
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+
+@utility rule {
+  border-bottom: 1px solid var(--border);
+}
+
+@utility fade-rise {
+  animation: fade-rise 0.5s ease-out both;
+}
+
+@keyframes fade-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
