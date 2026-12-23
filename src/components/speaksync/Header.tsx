@@ -1,12 +1,10 @@
-import { useState } from "react";
 import { cn } from "@/lib/utils";
 import { STATIC_DEMO, useSession } from "@/lib/session";
 
-const TABS = ["Dashboard", "Voice Analysis", "Clone", "Compare", "History", "Settings"];
+const TABS = ["Dashboard", "Voice Analysis", "Clone", "Compare", "Translate", "Settings"];
 
 export function Header() {
-  const [active, setActive] = useState("Dashboard");
-  const { online } = useSession();
+  const { online, tab: active, setTab: setActive } = useSession();
   return (
     <header className="border-b border-border bg-background">
       <div className="mx-auto flex max-w-[1800px] flex-wrap items-center gap-x-8 gap-y-2 px-4 py-3 sm:px-6">

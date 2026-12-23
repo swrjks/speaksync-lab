@@ -50,6 +50,8 @@ type Session = {
   voices: DemoVoice[];
   voiceId: string;
   setVoice: (id: string) => Promise<void>;
+  tab: string;
+  setTab: (t: string) => void;
 };
 
 const Ctx = createContext<Session | null>(null);
@@ -83,6 +85,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const [holdout, setHold] = useState<Holdout>(emptyHoldout);
   const [voices, setVoices] = useState<DemoVoice[]>([]);
   const [voiceId, setVoiceId] = useState("");
+  const [tab, setTab] = useState("Dashboard");
   const refUrl = useRef("");
   const cloneUrl = useRef("");
 
@@ -236,10 +239,10 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const value = useMemo<Session>(
     () => ({
       online, health, settings, setSettings, reference, clone, setReference, holdout, setHoldout, clearHoldout,
-      generate, clearClone, voices, voiceId, setVoice,
+      generate, clearClone, voices, voiceId, setVoice, tab, setTab,
     }),
     [online, health, settings, setSettings, reference, clone, setReference, holdout, setHoldout, clearHoldout,
-      generate, clearClone, voices, voiceId, setVoice],
+      generate, clearClone, voices, voiceId, setVoice, tab],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
